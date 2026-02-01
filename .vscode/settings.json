@@ -1,0 +1,15 @@
+{
+    "java.test.config": [
+        {
+            "name": "WithFXAccess",
+            "vmArgs": [
+                "--enable-native-access=javafx.graphics"
+            ],
+            "workingDirectory": "${workspaceFolder}"
+        }
+    ],
+    "java.test.defaultConfig": "WithFXAccess",
+    "[java]": {
+        "editor.formatOnSave": false
+    }
+}

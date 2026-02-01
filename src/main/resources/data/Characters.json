@@ -1,0 +1,48 @@
+[
+  {
+    "id": 10,
+    "location": -1,
+    "name": "Aaron",
+    "description": "Electrician",
+    "needPhrase": "I need something to fix this generator!",
+    "thankPhrases": ["Thank you for the help!"],
+    "wanted": [20, 23],
+    "gives": 26,
+    "x": 500,
+    "y": 200,
+    "imagePath": "electrician.png",
+    "size": 200
+  },
+  {
+    "id": 11,
+    "location": 5,
+    "name": "Elliott",
+    "description": "Scientist",
+    "needPhrase": "I need something to dilute this solution!",
+    "thankPhrases": ["Thank you for the help!", "You stopped an explosion!"],
+    "wanted": [22, 26],
+    "gives": 15,
+    "x": 75,
+    "y": 105,
+    "imagePath": "scientist.png",
+    "size": 350
+  },
+  {
+    "id": 12,
+    "location": 2,
+    "name": "Andreas",
+    "description": "Guard",
+    "needPhrase": "I'm dying!",
+    "thankPhrases": [
+      "Thank you for the help!",
+      "You are my hero!",
+      "You saved my life!"
+    ],
+    "wanted": [15],
+    "gives": 21,
+    "x": 835,
+    "y": 200,
+    "imagePath": "guard.png",
+    "size": 200
+  }
+]

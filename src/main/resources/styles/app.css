@@ -1,0 +1,83 @@
+/* Primary red button (default state) */
+.btn-primary {
+  -fx-background-color: #f71111;
+  -fx-text-fill: white;
+  -fx-font-weight: 700;
+  -fx-font-size: 46px;
+  -fx-background-radius: 14;
+  -fx-padding: 6 22 6 22;
+}
+
+/* Darker on hover */
+.btn-primary:hover {
+  -fx-background-color: #b23232;
+}
+
+/* Even darker when pressed (armed) */
+.btn-primary:armed {
+  -fx-background-color: #7b1313;
+}
+
+/* ===== Base theme ===== */
+.root {
+  -fx-background-color: #1E1E1E;
+  -fx-font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+.frame {
+  -fx-background-color: #D7DEE7;
+  -fx-background-radius: 8;
+  -fx-effect: dropshadow(gaussian, rgba(0,0,0,.25), 10, 0, 0, 2);
+}
+.panel {
+  -fx-background-color: #FFFFFF;
+  -fx-background-radius: 10;
+  -fx-padding: 8;
+  -fx-border-color: #9BA7B4;
+  -fx-border-radius: 10;
+}
+
+/* Top bar */
+.topbar { -fx-background-color: linear-gradient(#8FBAE6,#73A8DD); -fx-background-radius: 6; }
+.title  { -fx-font-size: 28px; -fx-font-weight: 800; -fx-text-fill: #2E7031; }
+.turns  { -fx-font-size: 20px; -fx-font-weight: 700; }
+.gear {
+  -fx-background-color: rgba(255,255,255,0.4);
+  -fx-background-radius: 8;
+  -fx-font-size: 16px;
+}
+
+/* Elevator 7-seg display */
+.elev-display {
+  -fx-background-color: linear-gradient(#222,#111);
+  -fx-background-radius: 10;
+  -fx-padding: 10;
+  -fx-border-color: #444;
+  -fx-border-radius: 10;
+}
+.elev-caption { -fx-text-fill: #D0D0D0; -fx-font-size: 12px; }
+.elev-digit   { -fx-text-fill: #FF7A00; -fx-font-size: 42px; -fx-font-weight: 800; -fx-font-family: "Consolas"; }
+
+/* Floor keypad */
+.key {
+  -fx-background-color: #E5EDF6;
+  -fx-background-radius: 8;
+  -fx-border-color: #9BA7B4;
+  -fx-border-radius: 8;
+  -fx-font-weight: 700;
+}
+.key:hover { -fx-background-color: #D6E6F7; }
+.key:armed { -fx-background-color: #C8DAF1; }
+
+/* Inventory bar */
+.inventory {
+  -fx-background-color: #EEF3F8;
+  -fx-background-radius: 8;
+  -fx-border-color: #C6D2DF;
+  -fx-border-radius: 8;
+}
+.slot {
+  -fx-background-color: white;
+  -fx-background-radius: 8;
+  -fx-border-color: #9BA7B4;
+  -fx-border-radius: 8;
+}

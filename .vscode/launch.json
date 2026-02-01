@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "group06.elevatorescape/group06.elevatorescape.Main",
+            "projectName": "ElevatorEscape",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "vmArgs": "--enable-native-access=javafx.graphics"
+        }
+    ]
+}
